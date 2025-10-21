@@ -1,5 +1,5 @@
 # Mini Minecraft clone (text-based)
-world_size = 32
+world_size = 44
 world = [[" " for _ in range(world_size)] for _ in range(world_size)]
 
 def print_world():
